@@ -1,3 +1,5 @@
+![icon.png](https://github.com/tommistolercz/plugin.video.vk/blob/master/resources/icon.png)
+
 - [Usecase view](#usecase-view)
 - [Logical view](#logical-view)
 - [Component view](#component-view)
